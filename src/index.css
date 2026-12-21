@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --mp-bg-main: #0B1120;
+    --mp-bg-card: #151F32;
+    --mp-bg-secondary: #1C2940;
+    --mp-accent: #3B82F6;
+    --mp-bull: #00C087;
+    --mp-bear: #FF5B6E;
+    --mp-text-primary: #F1F5F9;
+    --mp-text-secondary: #94A3B8;
+    --mp-border: #263449;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+/* Custom sleek terminal scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.25);
+  border-radius: 9999px;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #263449;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B82F6;
+}

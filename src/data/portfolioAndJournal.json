@@ -1,0 +1,76 @@
+{
+  "holdings": [],
+  "positions": [],
+  "journal": [
+    {
+      "id": "j1",
+      "date": "2026-12-18 10:15",
+      "symbol": "INFY",
+      "setup": "VWAP Pullback + Volume Surge",
+      "side": "LONG",
+      "entry": 1884.5,
+      "exit": 1914.2,
+      "qty": 100,
+      "pnl": 2970,
+      "rMultiple": 2.4,
+      "emotion": "Disciplined",
+      "notes": "Clean bounce off morning VWAP with NIFTY IT leading breadth."
+    },
+    {
+      "id": "j2",
+      "date": "2026-12-17 14:20",
+      "symbol": "NIFTY 24800 CE",
+      "setup": "ORB 15m Breakout",
+      "side": "LONG",
+      "entry": 118.4,
+      "exit": 154.0,
+      "qty": 150,
+      "pnl": 5340,
+      "rMultiple": 2.1,
+      "emotion": "Patient",
+      "notes": "Waited for 15m candle close above 24,740 before scaling in."
+    },
+    {
+      "id": "j3",
+      "date": "2026-12-16 11:05",
+      "symbol": "ADANIENT",
+      "setup": "Breakdown Retest Short",
+      "side": "SHORT",
+      "entry": 2562.0,
+      "exit": 2514.5,
+      "qty": 60,
+      "pnl": 2850,
+      "rMultiple": 1.8,
+      "emotion": "Disciplined",
+      "notes": "Rejected EMA 20 on 15m chart with rising sell-side volume."
+    },
+    {
+      "id": "j4",
+      "date": "2026-12-15 13:45",
+      "symbol": "TATAMOTORS",
+      "setup": "Counter-trend Reversal",
+      "side": "LONG",
+      "entry": 808.0,
+      "exit": 794.5,
+      "qty": 120,
+      "pnl": -1620,
+      "rMultiple": -1.0,
+      "emotion": "FOMO",
+      "notes": "Entered before confirmation candle closed; respected hard SL."
+    },
+    {
+      "id": "j5",
+      "date": "2026-12-12 09:42",
+      "symbol": "SBIN",
+      "setup": "PSU Bank Sector Momentum",
+      "side": "LONG",
+      "entry": 818.0,
+      "exit": 839.4,
+      "qty": 200,
+      "pnl": 4280,
+      "rMultiple": 2.7,
+      "emotion": "Patient",
+      "notes": "Strong relative strength vs BANK NIFTY right after opening range."
+    }
+  ]
+}

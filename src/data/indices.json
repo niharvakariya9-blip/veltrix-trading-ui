@@ -1,0 +1,86 @@
+{
+  "indices": [
+    {
+      "id": "NIFTY50",
+      "name": "NIFTY 50",
+      "exchange": "NSE",
+      "price": 24842.65,
+      "change": 184.35,
+      "changePercent": 0.75,
+      "open": 24698.4,
+      "high": 24876.9,
+      "low": 24672.15,
+      "prevClose": 24658.3,
+      "sparkline": [24660, 24695, 24712, 24705, 24748, 24782, 24795, 24815, 24854, 24842.65]
+    },
+    {
+      "id": "BANKNIFTY",
+      "name": "BANK NIFTY",
+      "exchange": "NSE",
+      "price": 52684.2,
+      "change": -148.9,
+      "changePercent": -0.28,
+      "open": 52815.0,
+      "high": 52910.4,
+      "low": 52540.75,
+      "prevClose": 52833.1,
+      "sparkline": [52830, 52860, 52820, 52775, 52740, 52690, 52655, 52672, 52708, 52684.2]
+    },
+    {
+      "id": "SENSEX",
+      "name": "SENSEX",
+      "exchange": "BSE",
+      "price": 81924.8,
+      "change": 562.45,
+      "changePercent": 0.69,
+      "open": 81490.2,
+      "high": 82045.1,
+      "low": 81420.6,
+      "prevClose": 81362.35,
+      "sparkline": [81365, 81480, 81540, 81595, 81670, 81740, 81810, 81865, 81960, 81924.8]
+    }
+  ],
+  "sectors": [
+    { "name": "NIFTY IT", "indexValue": 43812.4, "changePercent": 1.84, "advances": 9, "declines": 1, "topStock": "WIPRO" },
+    { "name": "NIFTY PHARMA", "indexValue": 22648.9, "changePercent": 1.42, "advances": 14, "declines": 6, "topStock": "SUNPHARMA" },
+    { "name": "NIFTY ENERGY", "indexValue": 39120.15, "changePercent": 1.18, "advances": 8, "declines": 2, "topStock": "RELIANCE" },
+    { "name": "NIFTY PSU BANK", "indexValue": 6842.7, "changePercent": 1.05, "advances": 10, "declines": 2, "topStock": "SBIN" },
+    { "name": "NIFTY FMCG", "indexValue": 57924.3, "changePercent": 0.48, "advances": 10, "declines": 5, "topStock": "ITC" },
+    { "name": "NIFTY BANK", "indexValue": 52684.2, "changePercent": -0.28, "advances": 5, "declines": 7, "topStock": "SBIN" },
+    { "name": "NIFTY METAL", "indexValue": 9145.6, "changePercent": -0.64, "advances": 4, "declines": 11, "topStock": "TATASTEEL" },
+    { "name": "NIFTY AUTO", "indexValue": 23418.85, "changePercent": -1.12, "advances": 3, "declines": 12, "topStock": "M&M" }
+  ],
+  "marketBreadth": {
+    "advances": 1342,
+    "declines": 896,
+    "unchanged": 94,
+    "indiaVix": 13.42,
+    "indiaVixChange": -2.61,
+    "fiiNetCr": 1842.6,
+    "diiNetCr": 1126.4,
+    "pcrNifty": 1.14
+  },
+  "notifications": [
+    {
+      "id": "n1",
+      "title": "NIFTY 50 Breakout Alert",
+      "message": "NIFTY 50 crossed 24,800 resistance with strong IT & Energy breadth.",
+      "time": "2m ago",
+      "type": "bullish"
+    },
+    {
+      "id": "n2",
+      "title": "RELIANCE Volume Spike",
+      "message": "Intraday volume 1.26x 20-day average above VWAP ₹1,274.40.",
+      "time": "14m ago",
+      "type": "info"
+    },
+    {
+      "id": "n3",
+      "title": "BANK NIFTY Expiry Watch",
+      "message": "Heavy Call writing spotted at 52,800 CE and Put support at 52,500 PE.",
+      "time": "32m ago",
+      "type": "warning"
+    }
+  ]
+}
