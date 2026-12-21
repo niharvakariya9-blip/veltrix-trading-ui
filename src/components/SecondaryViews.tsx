@@ -828,7 +828,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
 
       <div className="rounded-xl border border-[#263449] bg-[#0B1120] overflow-hidden shadow-xs">
         <img
-          src="/veltrix-logo.jpg"
+          src={`${import.meta.env.BASE_URL}veltrix-logo.jpg`}
           alt="VELTRIX — Trade • Analyze • Grow"
           className="w-full max-h-48 object-contain mx-auto bg-[#070B12]"
         />
